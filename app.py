@@ -417,7 +417,7 @@ def main():
 
         if not login_ok:
             send_telegram_message(format_notification("❌ 登录失败", error="Password 登录失败"))
-            return
+            sys.exit(1)
 
         # 提取当前到期日期
         sb.sleep(3)
